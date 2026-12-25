@@ -98,6 +98,7 @@ Ports:   Do NOT expose OpenClaw Gateway publicly — bind to localhost only
 
 ## Community Resources
 
+- **[AI Agent Hosting Finder](https://github.com/aiagentstore/ai-agent-hosting-finder)** — Filter managed OpenClaw hosts by backups, browser control and model key support, with links to provider documentation. — `comparison` `managed`
 - **[r/openclaw](https://reddit.com/r/openclaw)** — Main community subreddit. Best place for troubleshooting, showcase posts, and discussion of new versions.
 - **[r/selfhosted](https://reddit.com/r/selfhosted)** — Broader self-hosting community. Frequent OpenClaw threads, especially around VPS setup and Docker configs.
 - **[OpenClaw GitHub Discussions](https://github.com/openclaw/openclaw/discussions)** — Official upstream discussions. Good for tracking roadmap and version-specific issues.
