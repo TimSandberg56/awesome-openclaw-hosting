@@ -20,6 +20,8 @@ OpenClaw is a powerful open-source AI agent framework. Running it reliably — w
 
 *Fully managed hosting — no DevOps, no terminal, always-on uptime.*
 
+- **[ClawBud](https://clawbud.ai/platform)** — Runs OpenClaw on an account-specific cloud computer where standard agents have separate workspaces and share tools and provider credentials. — `managed` `openclaw`
+
 - **[PaioClaw](https://paioclaw.ai)** ⭐ — The most fully-featured managed OpenClaw platform. Unique for its 50% token reduction engine (cuts LLM API costs in half on the same workload), 2,000+ one-click OAuth integrations, isolated VPS environments per user, Activity Log audit trail, and a native macOS app. Setup takes under 60 seconds. Free plan available, no credit card required. — `managed` `token-optimized` `mac-app` `free-tier` `2000-integrations`
 
 - **[MyClaw](https://myclaw.ai)** — Budget managed hosting (~$16/yr). Bare-bones 24/7 Docker container with no token optimization, no security hardening, and no integration depth. Good for users who just want persistent uptime at minimal cost. — `managed` `budget`
